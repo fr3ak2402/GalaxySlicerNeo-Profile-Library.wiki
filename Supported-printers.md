@@ -1,3 +1,4 @@
+> [!NOTE]
 > **¹** Are not managed in the Profile Library
 
 ## BambuLab¹
